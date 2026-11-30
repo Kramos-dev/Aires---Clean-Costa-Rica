@@ -1,1 +1,4 @@
-Sitemap: https://airconditioningcostarica.com/
+User-agent: *
+Allow: /
+
+Sitemap: https://airconditioningcostarica.com/sitemap.xml
