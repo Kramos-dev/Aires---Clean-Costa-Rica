@@ -1,84 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Página Principal -->
-  <url>
-    <loc>https://airconditioningcostarica.com/</loc>
-    <priority>1.00</priority>
-  </url>
-
-  <!-- Categoría Principal de Servicios -->
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/</loc>
-    <priority>0.90</priority>
-  </url>
-
-  <!-- Páginas de Servicios HVAC Específicos -->
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/instalacion-aire-acondicionado/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/mantenimiento-aire-acondicionado/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/reparacion-aire-acondicionado/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/limpieza-aire-acondicionado/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/diagnostico-aire-acondicionado/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/recarga-refrigerante-gas/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/deteccion-fugas-gas/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/instalacion-tecnologia-inverter/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/mini-split-multi-split/</loc>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/servicios/sistemas-hvac-comercial/</loc>
-    <priority>0.80</priority>
-  </url>
-
-  <!-- Cobertura Geográfica (SEO Local Costa Rica) -->
-  <url>
-    <loc>https://airconditioningcostarica.com/cobertura/san-jose-escazu-santa-ana/</loc>
-    <priority>0.70</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/cobertura/heredia-alajuela-cartago/</loc>
-    <priority>0.70</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/cobertura/jaco-herradura-los-suenos/</loc>
-    <priority>0.70</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/cobertura/guanacaste-papagayo-nosara/</loc>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- Secciones Generales -->
-  <url>
-    <loc>https://airconditioningcostarica.com/blog/</loc>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://airconditioningcostarica.com/contacto/</loc>
-    <priority>0.60</priority>
-  </url>
+<url><loc>https://airconditioningcostarica.com/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/instalacion-aire-acondicionado/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/mantenimiento-aire-acondicionado/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/reparacion-aire-acondicionado/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/limpieza-aire-acondicionado/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/diagnostico-aire-acondicionado/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/recarga-refrigerante-gas/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/deteccion-fugas-gas/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/instalacion-tecnologia-inverter/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/mini-split-multi-split/</loc></url>
+<url><loc>https://airconditioningcostarica.com/servicios/sistemas-hvac-comercial/</loc></url>
+<url><loc>https://airconditioningcostarica.com/cobertura/san-jose-escazu-santa-ana/</loc></url>
+<url><loc>https://airconditioningcostarica.com/cobertura/heredia-alajuela-cartago/</loc></url>
+<url><loc>https://airconditioningcostarica.com/cobertura/jaco-herradura-los-suenos/</loc></url>
+<url><loc>https://airconditioningcostarica.com/cobertura/guanacaste-papagayo-nosara/</loc></url>
+<url><loc>https://airconditioningcostarica.com/blog/</loc></url>
+<url><loc>https://airconditioningcostarica.com/contacto/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/ac-installation/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/ac-maintenance/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/ac-repair/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/ac-cleaning/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/ac-diagnostics/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/refrigerant-service/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/refrigerant-leak-detection/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/inverter-ac/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/mini-split/</loc></url>
+<url><loc>https://airconditioningcostarica.com/en/services/commercial-hvac/</loc></url>
 </urlset>
