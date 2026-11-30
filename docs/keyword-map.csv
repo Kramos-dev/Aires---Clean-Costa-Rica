@@ -1,0 +1,12 @@
+keyword,intent,target,volume_status
+instalación de aire acondicionado Costa Rica,commercial,/servicios/instalacion-aire-acondicionado/,unmeasured
+mantenimiento de aires acondicionados,commercial,/servicios/mantenimiento-aire-acondicionado/,unmeasured
+reparación de aire acondicionado,commercial,/servicios/reparacion-aire-acondicionado/,unmeasured
+limpieza de aires,commercial,/servicios/limpieza-aire-acondicionado/,unmeasured
+instalación de mini splits,commercial,/servicios/mini-split-multi-split/,unmeasured
+mantenimiento preventivo y correctivo aire acondicionado,B2B,/servicios/sistemas-hvac-comercial/,unmeasured
+aire acondicionado Guanacaste,local,/cobertura/guanacaste/,unmeasured
+AC repair Tamarindo,local,/en/locations/guanacaste/tamarindo/,unmeasured
+mantenimiento aire acondicionado hoteles Guanacaste,B2B,/cobertura/guanacaste/hoteles-de-playa/,unmeasured
+precio instalación aire acondicionado,informational,/guias/precio-instalacion/,unmeasured
+calcular BTU aire acondicionado,informational,/guias/calcular-btu/,unmeasured
