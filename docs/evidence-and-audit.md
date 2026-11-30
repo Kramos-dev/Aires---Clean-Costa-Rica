@@ -1,0 +1,10 @@
+# Evidence and audit checklist
+Public search review 2026-11-29: https://buenoficio.co.cr/aire-acondicionado/ lists local technicians and highlights reviews and WhatsApp; https://climaticocr.com/ emphasizes national coverage and commercial work; https://www.guanacastecr.com/es/empresas-y-contratistas-de-aire-acondicionado-y-climatizacion uses installation, cleaning and mini-split terminology. https://182.cr/mercado/72101511 contains procurement language for preventive/corrective maintenance. These are observed terms, not Google search volumes or ranking positions.
+Obtain Keyword Planner export for Costa Rica, Spanish and English; compare Search Console queries and landing pages over 90 days. No fabricated volumes.
+Google Business Profile: confirm actual base, staffed premises or service-area eligibility, business name, hours, profile ownership and verification. Do not create artificial locations.
+Project evidence: client publication permission, approximate location, date, equipment, verified problem, work done, measured result where available, original photographs, technician review. Never fabricate reviews or logos.
+Photo workflow: strip personal metadata, obtain rights, export WebP/AVIF at appropriate dimensions, provide descriptive alt, width/height, lazy load below fold only. Preserve original files privately.
+Indexing: public sitemap could not be retrieved by the search tool; this is inconclusive. Check Search Console sitemap status and Page indexing reports, inspect home and samples of each template in both languages. Review duplicate regional pages. Validate live HTTP status and canonical.
+Structured data: validate JSON syntax and visible-content correspondence using https://validator.schema.org/ and https://search.google.com/test/rich-results . No fake ratings.
+Performance: https://pagespeed.web.dev/ test mobile home, services, guides, coastal destinations; measure before optimizing; no scores claimed.
+Backlinks: request genuine listing at Guanacaste directory and relevant professional associations; no paid link scheme.
